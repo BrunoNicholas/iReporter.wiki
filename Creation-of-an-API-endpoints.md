@@ -32,21 +32,21 @@ The API endpoints should respond with a JSON object specifying the HTTP ​statu
 
 **On Success**
 
-'''json
+```json
 {
     'status' : 200,
     'data' : {...}
 }
-'''
+```
 
 **On Error**
 
-'''json
+```json
 {
     'status' : 404,
     'error' : 'relevant-error-message'
 }
-'''
+```
 
 The status codes above are provided as samples, and by no way specify that all success responses should have ​200​ or all error responses should have ​400.
 
