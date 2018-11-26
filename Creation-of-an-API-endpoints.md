@@ -1,7 +1,7 @@
 ## Challenge 2
 This section requires the creation of the iReporter Application Programming Interface (API) endpoints as a specification section. This section requires the use of data structures for structuring data instead of a database.
 
-The challenge runs for not more than a week, so from Sunday 25th/Nov/2018 to Friday, 30th/Nov/2018 although I will only have three or two days for this, due to undetermined circumstances.
+The challenge runs for not more than a week, so from _Sunday 25th/Nov/2018_ to _Friday, 30th/Nov/2018_ although I will only have three or two days for this, due to undetermined circumstances.
 
 A pull request on GitHub is required for each feature in the challenge and then after, it is required to merge into the develop branch.
 
@@ -31,6 +31,7 @@ specification​ on page 14 working. Also, refer to the​ ​entity specificati
 The API endpoints should respond with a JSON object specifying the HTTP ​status​ code, and either a ​data​ property (on success) or an ​error property​ (on failure). When present, the ​data property is always an ​array​, even if there’s none, one, or several items within it.
 
 **On Success**
+
 '''
 {
     'status' : 200,
@@ -39,6 +40,7 @@ The API endpoints should respond with a JSON object specifying the HTTP ​statu
 '''
 
 **On Error**
+
 '''
 {
     'status' : 404,
