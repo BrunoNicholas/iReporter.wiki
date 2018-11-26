@@ -32,8 +32,7 @@ The API endpoints should respond with a JSON object specifying the HTTP ​statu
 
 **On Success**
 
-'''
-{
+'''{
     'status' : 200,
     'data' : {...}
 }
@@ -41,8 +40,7 @@ The API endpoints should respond with a JSON object specifying the HTTP ​statu
 
 **On Error**
 
-'''
-{
+'''{
     'status' : 404,
     'error' : 'relevant-error-message'
 }
